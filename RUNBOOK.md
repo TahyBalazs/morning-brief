@@ -1,4 +1,4 @@
-# The Morning Brief – daily runbook
+# Budapest Morning Brief – daily runbook
 
 Produced every day for Balázs Tahy (Budapest-based M&A / PE professional, partner at an exit-advisory firm). Audience: sophisticated investors, PE firms, senior executives.
 Format: **bilingual**. Part one (Hungary) and the name-day segment are in **Hungarian**; the episode then switches to **English** for Europe and European private equity.
@@ -33,7 +33,7 @@ Structure:
 ```
 [HU]
 
-Jó reggelt! Ez a Reggeli Hírösszefoglaló, <év szóval> <hónap> <nap sorszáma>, <hét napja>. Magyarország, Európa és az európai magántőke-piac, nagyjából tizenöt percben.
+Jó reggelt! Ez a Budapest Morning Brief, <év szóval> <hónap> <nap sorszáma>, <hét napja>. Magyarország, Európa és az európai magántőke-piac, nagyjából tizenöt percben.
 
 [PAUSE]
 

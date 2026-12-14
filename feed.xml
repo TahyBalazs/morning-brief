@@ -1,25 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
  <channel>
-  <title>The Morning Brief</title>
+  <title>Budapest Morning Brief</title>
   <link>https://tahybalazs.github.io/morning-brief/</link>
   <atom:link href="https://tahybalazs.github.io/morning-brief/feed.xml" rel="self" type="application/rss+xml"/>
   <language>en</language>
-  <description>A daily English-language briefing for investors and executives: Hungarian politics and economy, European politics and economy, and lower to mid-market private equity. Researched and written by AI from published news reports and read by a synthetic voice.</description>
-  <itunes:summary>A daily English-language briefing for investors and executives: Hungarian politics and economy, European politics and economy, and lower to mid-market private equity. Researched and written by AI from published news reports and read by a synthetic voice.</itunes:summary>
+  <description>A daily bilingual briefing for investors and executives: Hungarian politics and economy (in Hungarian), then European politics, economy and lower to mid-market European private equity (in English). Researched and written by AI from published news reports and read by synthetic voices.</description>
+  <itunes:summary>A daily bilingual briefing for investors and executives: Hungarian politics and economy (in Hungarian), then European politics, economy and lower to mid-market European private equity (in English). Researched and written by AI from published news reports and read by synthetic voices.</itunes:summary>
   <itunes:author>Balázs Tahy</itunes:author>
   <itunes:owner><itunes:name>Balázs Tahy</itunes:name><itunes:email>tahybalazs@gmail.com</itunes:email></itunes:owner>
-  <itunes:image href="https://tahybalazs.github.io/morning-brief/cover.jpg"/>
-  <image><url>https://tahybalazs.github.io/morning-brief/cover.jpg</url><title>The Morning Brief</title><link>https://tahybalazs.github.io/morning-brief/</link></image>
+  <itunes:image href="https://tahybalazs.github.io/morning-brief/cover-v2.jpg"/>
+  <image><url>https://tahybalazs.github.io/morning-brief/cover-v2.jpg</url><title>Budapest Morning Brief</title><link>https://tahybalazs.github.io/morning-brief/</link></image>
   <itunes:category text="News"><itunes:category text="Business News"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <item>
-   <title>The Morning Brief – Monday, 14 December 2026</title>
+   <title>Budapest Morning Brief – Monday, 14 December 2026</title>
    <description>Hungary's deficit procedure and this week's rate decision; the ECB set to hike on Thursday, Belgium's government falls; Siparex's nuclear fund, minority deals and CEE succession.</description>
    <enclosure url="https://tahybalazs.github.io/morning-brief/episodes/morning-brief-2026-12-14.mp3" length="8650125" type="audio/mpeg"/>
    <guid isPermaLink="false">morning-brief-2026-12-14</guid>
-   <pubDate>Mon, 14 Dec 2026 13:23:48 +0000</pubDate>
+   <pubDate>Mon, 14 Dec 2026 18:27:45 +0000</pubDate>
    <itunes:duration>00:12:00</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>

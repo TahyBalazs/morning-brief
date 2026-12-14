@@ -21,7 +21,7 @@ fpath = os.path.join(repo, "episodes", fname)
 dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration",
                                      "-of", "csv=p=0", fpath]).decode().strip())
 d = datetime.strptime(date, "%Y-%m-%d")
-title = f"The Morning Brief – {d.strftime('%A')}, {d.day} {d.strftime('%B %Y')}"
+title = f"{cfg['title']} – {d.strftime('%A')}, {d.day} {d.strftime('%B %Y')}"
 pub = datetime.now(timezone.utc)
 eps = [e for e in eps if e["date"] != date]
 eps.append({"date": date, "file": fname, "title": title, "description": desc,
@@ -57,8 +57,8 @@ feed = f"""<?xml version="1.0" encoding="UTF-8"?>
   <itunes:summary>{escape(cfg['description'])}</itunes:summary>
   <itunes:author>{escape(cfg['author'])}</itunes:author>
   <itunes:owner><itunes:name>{escape(cfg['author'])}</itunes:name><itunes:email>{escape(cfg['email'])}</itunes:email></itunes:owner>
-  <itunes:image href="{BASE}/cover.jpg"/>
-  <image><url>{BASE}/cover.jpg</url><title>{escape(cfg['title'])}</title><link>{BASE}/</link></image>
+  <itunes:image href="{BASE}/cover-v2.jpg"/>
+  <image><url>{BASE}/cover-v2.jpg</url><title>{escape(cfg['title'])}</title><link>{BASE}/</link></image>
   <itunes:category text="News"><itunes:category text="Business News"/></itunes:category>
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>{items}
