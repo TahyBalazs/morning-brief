@@ -1,1 +1,3 @@
-# morning-brief
+# The Morning Brief
+
+Daily podcast feed: https://tahybalazs.github.io/morning-brief/feed.xml
