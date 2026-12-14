@@ -18,13 +18,17 @@ Use WebSearch (standard first, extended if thin) and WebFetch on the actual arti
 Check every figure, name and date against a fetched source. Never invent facts. If a section is quiet, say so briefly and keep it short.
 
 ## 3. Script (save as scripts/YYYY-MM-DD.txt)
-- English, written for the ear, 1,700–2,000 words (≈12–14 min).
+- English, written for the ear, 1,800–2,100 words (≈13–15 min).
 - Tone: a seasoned financial journalist – confident, precise, neutral; no opinion on parties or candidates. Short sentences. Give the "so what" for investors where genuinely useful.
 - Wording entirely your own; no quotes longer than a few words; no copying article structure.
 - TTS rules: write numbers as words ("five and a half per cent", "thirty-one billion forints", "twenty twenty-seven"); no symbols (%, €, HUF, &), no abbreviations that need expanding except well-known ones (ECB, EU, IPO, GDP); no bullet points, headings or markdown.
 - Structure, paragraphs separated by blank lines, a line containing only `[PAUSE]` between stories:
   - Open: "Good morning. This is The Morning Brief for <Weekday>, the <ordinal> of <Month>, <year in words>. Hungary, Europe, and private equity, in about fifteen minutes."
   - "Part one. Hungary." … "Part two. Europe." … "Part three. Private equity, with a focus on the lower and mid-market."
+  - "And finally, a lighter note." A segment of 80–130 words, always placed after private equity and before the close:
+    - **Name day:** today's Hungarian name day(s) (névnap). Use the main name(s) from a fetched Hungarian calendar (search "névnap <month in Hungarian> <day>", e.g. calendar.center/hu, hungarianreference.com, naptar sites). After each name, add an English respelling so the voice can say it, e.g. "Szilárda, pronounced SEEL-ar-dah". One short line on the name's origin or meaning if a fetched source gives it.
+    - **On this day:** one verified historical fact for today's date, preferring Hungarian, European, financial or business history (check against a fetched page, e.g. the Wikipedia page for the date). If the date also carries a Hungarian folk custom (e.g. Luca day on 13 December), mention it instead of or alongside the history fact.
+    - Keep it warm and light, but factual. Never guess a name day or a date.
   - Close: one line on what to watch in the coming days, then exactly: "This briefing is researched and written by AI from published news reports, and read by a synthetic voice. Please check the original sources before acting on anything you have heard." then "Have a good day."
 
 ## 4. Render and publish
