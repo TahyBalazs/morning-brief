@@ -5,11 +5,11 @@ Format: **bilingual**. Part one (Hungary) and the name-day segment are in **Hung
 
 ## 1. Setup (fresh cloud session)
 - Attach the repo with push access (add_repo TahyBalazs/morning-brief, access "push"), then clone it to /home/claude/morning-brief (git clone --depth 1).
-- `pip install --break-system-packages -q kokoro-onnx soundfile onnxruntime piper-tts`
+- `pip install --break-system-packages -q kokoro-onnx soundfile onnxruntime sherpa-onnx`
 - Download models into /home/claude/models (all from GitHub releases):
   - https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
   - https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
-  - https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-hu_HU-berta-medium.tar.bz2 → extract with `tar xjf` so that /home/claude/models/vits-piper-hu_HU-berta-medium/hu_HU-berta-medium.onnx exists
+  - https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/sherpa-onnx-supertonic-3-tts-int8-2026-05-11.tar.bz2 → extract with `tar xjf` so that /home/claude/models/sherpa-onnx-supertonic-3-tts-int8-2026-05-11/voice.bin exists (Hungarian voice)
 - ffmpeg is preinstalled.
 
 ## 2. Research (last ~24 hours; weekend editions cover since the previous episode)
@@ -22,18 +22,19 @@ Use WebSearch (standard first, extended if thin) and WebFetch on the actual arti
 Check every figure, name and date against a fetched source. Never invent facts. If a section is quiet, say so briefly.
 
 ## 3. Script (save as scripts/YYYY-MM-DD.txt)
-- Length ≈1,900–2,200 words in total (≈13–15 min): Hungarian part ≈800–900 words, English part ≈1,000–1,200 words.
+- Length ≈1,900–2,200 words in total (≈20 min at the slower pace Balázs approved on 15 December 2026): Hungarian part ≈800–900 words, English part ≈1,000–1,200 words.
 - Tone: seasoned financial journalist – confident, precise, neutral; no opinion on parties or candidates. Short sentences. The investor "so what" where genuinely useful.
 - Wording entirely your own; no copying article structure.
 - **Hungarian part:** natural, idiomatic Hungarian in the register of a quality news programme (e.g. InfoRádió). Numbers, dates and percentages written out in Hungarian words ("öt és fél százalék", "harmincegymilliárd forint", "december tizennegyedike"). No symbols; spell out institutions ("Európai Központi Bank", "Magyar Nemzeti Bank") rather than abbreviations, except EU.
 - **English part:** numbers as words ("five and a half per cent", "twenty twenty-seven"); no symbols (%, €, &); well-known abbreviations only (ECB, EU, IPO, GDP).
-- No bullet points, headings or markdown. Paragraphs separated by blank lines; a line containing only `[PAUSE]` between stories; a line containing only `[HU]` or `[EN]` switches language and voice.
+- **Foreign names in the English part:** for names an English voice would misread, add an entry to tools/names.json ("Name": "IPA", American-English phonemes as in the existing entries). This only affects pronunciation; keep the correct spelling in the script.
+- No bullet points, headings or markdown. Paragraphs separated by blank lines; a line containing only `[PAUSE]` between stories (it plays a soft chime, so use it only where one item ends and the next begins); a line containing only `[HU]` or `[EN]` switches language and voice.
 
 Structure:
 ```
 [HU]
 
-Jó reggelt! Ez a Budapest Morning Brief, <év szóval> <hónap> <nap sorszáma>, <hét napja>. Magyarország, Európa és az európai magántőke-piac, nagyjából tizenöt percben.
+Jó reggelt! Ez a Budapest Morning Brief, <év szóval> <hónap> <nap sorszáma>, <hét napja>. Magyarország, Európa és az európai magántőke-piac, nagyjából húsz percben.
 
 [PAUSE]
 
@@ -72,7 +73,7 @@ Have a good day.
 ## 4. Render and publish
 ```
 cd /home/claude/morning-brief
-python3 tools/render.py scripts/DATE.txt episodes/morning-brief-DATE.mp3 /home/claude/models   # ~5–7 min
+python3 tools/render.py scripts/DATE.txt episodes/morning-brief-DATE.mp3 /home/claude/models   # ~6 min; run with a 10-minute timeout or in the background
 python3 tools/build_feed.py . DATE "<one-sentence English episode description, under 300 characters>"
 python3 -c "import xml.dom.minidom as m; m.parse('feed.xml')"
 git add -A && git -c user.name="Morning Brief Bot" -c user.email="tahybalazs@users.noreply.github.com" commit -m "Episode DATE"
