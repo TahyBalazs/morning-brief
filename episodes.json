@@ -1,5 +1,14 @@
 [
  {
+  "date": "2026-12-28",
+  "file": "morning-brief-2026-12-28.mp3",
+  "title": "Budapest Morning Brief – Monday, 28 December 2026",
+  "description": "Magyar Péter's year-end interview and the Etele Plaza deal; Serbia's presidential vote, Fico's reported Moscow trip and Russian incursions on the EU's eastern flank; a quiet holiday week in European PE.",
+  "bytes": 6907028,
+  "duration": 863,
+  "pub": "Mon, 28 Dec 2026 04:38:04 +0000"
+ },
+ {
   "date": "2026-12-27",
   "file": "morning-brief-2026-12-27.mp3",
   "title": "Budapest Morning Brief – Sunday, 27 December 2026",
@@ -115,14 +124,5 @@
   "bytes": 9447802,
   "duration": 1180,
   "pub": "Tue, 15 Dec 2026 07:31:36 +0000"
- },
- {
-  "date": "2026-12-14",
-  "file": "morning-brief-2026-12-14.mp3",
-  "title": "Budapest Morning Brief – Monday, 14 December 2026",
-  "description": "Hungary's deficit procedure and this week's rate decision; the ECB set to hike on Thursday, Belgium's government falls; Siparex's nuclear fund, minority deals and CEE succession.",
-  "bytes": 8650125,
-  "duration": 720,
-  "pub": "Mon, 14 Dec 2026 18:27:45 +0000"
  }
 ]

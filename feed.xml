@@ -15,6 +15,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <item>
+   <title>Budapest Morning Brief – Monday, 28 December 2026</title>
+   <description>Magyar Péter's year-end interview and the Etele Plaza deal; Serbia's presidential vote, Fico's reported Moscow trip and Russian incursions on the EU's eastern flank; a quiet holiday week in European PE.</description>
+   <enclosure url="https://tahybalazs.github.io/morning-brief/episodes/morning-brief-2026-12-28.mp3" length="6907028" type="audio/mpeg"/>
+   <guid isPermaLink="false">morning-brief-2026-12-28</guid>
+   <pubDate>Mon, 28 Dec 2026 04:38:04 +0000</pubDate>
+   <itunes:duration>00:14:23</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
    <title>Budapest Morning Brief – Sunday, 27 December 2026</title>
    <description>Year-end status check: EU funds and the Article 7 file in Hungary, a new ECB leadership facing an inflation peak, EU enlargement and trade, and a UK succession buyout in the lower mid-market.</description>
    <enclosure url="https://tahybalazs.github.io/morning-brief/episodes/morning-brief-2026-12-27.mp3" length="7438881" type="audio/mpeg"/>
@@ -141,16 +151,6 @@
    <guid isPermaLink="false">morning-brief-2026-12-15</guid>
    <pubDate>Tue, 15 Dec 2026 07:31:36 +0000</pubDate>
    <itunes:duration>00:19:40</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-  </item>
-  <item>
-   <title>Budapest Morning Brief – Monday, 14 December 2026</title>
-   <description>Hungary's deficit procedure and this week's rate decision; the ECB set to hike on Thursday, Belgium's government falls; Siparex's nuclear fund, minority deals and CEE succession.</description>
-   <enclosure url="https://tahybalazs.github.io/morning-brief/episodes/morning-brief-2026-12-14.mp3" length="8650125" type="audio/mpeg"/>
-   <guid isPermaLink="false">morning-brief-2026-12-14</guid>
-   <pubDate>Mon, 14 Dec 2026 18:27:45 +0000</pubDate>
-   <itunes:duration>00:12:00</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
   </item>
