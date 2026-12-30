@@ -15,6 +15,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <item>
+   <title>Budapest Morning Brief – Wednesday, 30 December 2026</title>
+   <description>Hungary repays 117 billion forints in mining royalties after an EU court ruling; Europe splits over US strikes on Cuba; Fico meets Putin; Finland and Poland face Russian missiles and drones; Spain's king asks Feijóo to form a government.</description>
+   <enclosure url="https://tahybalazs.github.io/morning-brief/episodes/morning-brief-2026-12-30.mp3" length="8572177" type="audio/mpeg"/>
+   <guid isPermaLink="false">morning-brief-2026-12-30</guid>
+   <pubDate>Wed, 30 Dec 2026 04:40:56 +0000</pubDate>
+   <itunes:duration>00:17:51</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
    <title>Budapest Morning Brief – Tuesday, 29 December 2026</title>
    <description>Serbia's new president, Fico meets Putin, eastern-flank airspace incidents and Hungary's wealth tax challenge, plus Italian and UK private equity deals and the rise of continuation vehicles.</description>
    <enclosure url="https://tahybalazs.github.io/morning-brief/episodes/morning-brief-2026-12-29.mp3" length="7838241" type="audio/mpeg"/>
@@ -141,16 +151,6 @@
    <guid isPermaLink="false">morning-brief-2026-12-17</guid>
    <pubDate>Thu, 17 Dec 2026 04:43:37 +0000</pubDate>
    <itunes:duration>00:18:45</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-  </item>
-  <item>
-   <title>Budapest Morning Brief – Wednesday, 16 December 2026</title>
-   <description>Hungary's central bank holds at 5.5% and cuts its growth outlook; MEPs back closing the Article 7 case; Hernández de Cos cleared for the ECB; softer 2035 car rules; plus European mid-market deals from Poland to the Nordics.</description>
-   <enclosure url="https://tahybalazs.github.io/morning-brief/episodes/morning-brief-2026-12-16.mp3" length="9331400" type="audio/mpeg"/>
-   <guid isPermaLink="false">morning-brief-2026-12-16</guid>
-   <pubDate>Wed, 16 Dec 2026 04:44:25 +0000</pubDate>
-   <itunes:duration>00:19:26</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
   </item>
