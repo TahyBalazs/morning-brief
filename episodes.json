@@ -1,5 +1,14 @@
 [
  {
+  "date": "2026-12-31",
+  "file": "morning-brief-2026-12-31.mp3",
+  "title": "Budapest Morning Brief – Thursday, 31 December 2026",
+  "description": "Year-end edition: Hungary's finance minister on the deficit, euro target and a new infrastructure fund; forint at a six-week high; the strong dollar and deficit pressure in Europe; a quiet week for European private equity.",
+  "bytes": 7873350,
+  "duration": 984,
+  "pub": "Thu, 31 Dec 2026 04:39:04 +0000"
+ },
+ {
   "date": "2026-12-30",
   "file": "morning-brief-2026-12-30.mp3",
   "title": "Budapest Morning Brief – Wednesday, 30 December 2026",
@@ -115,14 +124,5 @@
   "bytes": 4759763,
   "duration": 594,
   "pub": "Fri, 18 Dec 2026 04:38:00 +0000"
- },
- {
-  "date": "2026-12-17",
-  "file": "morning-brief-2026-12-17.mp3",
-  "title": "Budapest Morning Brief – Thursday, 17 December 2026",
-  "description": "Hungary's parliament passes the state assets, central bank and competition authority laws; ECB and Bank of England decide today; a short EU summit; Genesis Capital closes its fifth fund at 306 million euros, plus mid-market deals in Germany, France, Italy and Spain.",
-  "bytes": 9002466,
-  "duration": 1125,
-  "pub": "Thu, 17 Dec 2026 04:43:37 +0000"
  }
 ]
