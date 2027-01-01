@@ -15,6 +15,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <item>
+   <title>Budapest Morning Brief – Friday, 1 January 2027</title>
+   <description>New Year's Day edition: the Zalaszentbalázs tragedy, Hungary's January wage, pension and family allowance rises, Lithuania's EU Council presidency, the ECB backdrop, and December's European mid-market PE fundraises and exits.</description>
+   <enclosure url="https://tahybalazs.github.io/morning-brief/episodes/morning-brief-2027-01-01.mp3" length="6747577" type="audio/mpeg"/>
+   <guid isPermaLink="false">morning-brief-2027-01-01</guid>
+   <pubDate>Fri, 01 Jan 2027 04:37:52 +0000</pubDate>
+   <itunes:duration>00:14:03</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
    <title>Budapest Morning Brief – Thursday, 31 December 2026</title>
    <description>Year-end edition: Hungary's finance minister on the deficit, euro target and a new infrastructure fund; forint at a six-week high; the strong dollar and deficit pressure in Europe; a quiet week for European private equity.</description>
    <enclosure url="https://tahybalazs.github.io/morning-brief/episodes/morning-brief-2026-12-31.mp3" length="7873350" type="audio/mpeg"/>
@@ -141,16 +151,6 @@
    <guid isPermaLink="false">morning-brief-2026-12-19</guid>
    <pubDate>Sat, 19 Dec 2026 04:39:39 +0000</pubDate>
    <itunes:duration>00:13:35</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-  </item>
-  <item>
-   <title>Budapest Morning Brief – Friday, 18 December 2026</title>
-   <description>Hungary sets 23 December for a ten billion euro EU transfer and lifts its veto on Ukraine's last negotiating clusters; the ECB hikes to 2.75 per cent while the Bank of England holds; Advent and Genesis Capital close mid-market funds.</description>
-   <enclosure url="https://tahybalazs.github.io/morning-brief/episodes/morning-brief-2026-12-18.mp3" length="4759763" type="audio/mpeg"/>
-   <guid isPermaLink="false">morning-brief-2026-12-18</guid>
-   <pubDate>Fri, 18 Dec 2026 04:38:00 +0000</pubDate>
-   <itunes:duration>00:09:54</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
   </item>

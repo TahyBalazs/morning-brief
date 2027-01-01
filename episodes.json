@@ -1,5 +1,14 @@
 [
  {
+  "date": "2027-01-01",
+  "file": "morning-brief-2027-01-01.mp3",
+  "title": "Budapest Morning Brief – Friday, 1 January 2027",
+  "description": "New Year's Day edition: the Zalaszentbalázs tragedy, Hungary's January wage, pension and family allowance rises, Lithuania's EU Council presidency, the ECB backdrop, and December's European mid-market PE fundraises and exits.",
+  "bytes": 6747577,
+  "duration": 843,
+  "pub": "Fri, 01 Jan 2027 04:37:52 +0000"
+ },
+ {
   "date": "2026-12-31",
   "file": "morning-brief-2026-12-31.mp3",
   "title": "Budapest Morning Brief – Thursday, 31 December 2026",
@@ -115,14 +124,5 @@
   "bytes": 6523133,
   "duration": 815,
   "pub": "Sat, 19 Dec 2026 04:39:39 +0000"
- },
- {
-  "date": "2026-12-18",
-  "file": "morning-brief-2026-12-18.mp3",
-  "title": "Budapest Morning Brief – Friday, 18 December 2026",
-  "description": "Hungary sets 23 December for a ten billion euro EU transfer and lifts its veto on Ukraine's last negotiating clusters; the ECB hikes to 2.75 per cent while the Bank of England holds; Advent and Genesis Capital close mid-market funds.",
-  "bytes": 4759763,
-  "duration": 594,
-  "pub": "Fri, 18 Dec 2026 04:38:00 +0000"
  }
 ]
