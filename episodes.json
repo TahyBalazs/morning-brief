@@ -1,5 +1,14 @@
 [
  {
+  "date": "2027-01-02",
+  "file": "morning-brief-2027-01-02.mp3",
+  "title": "Budapest Morning Brief – Saturday, 2 January 2027",
+  "description": "Hungary's New Year address and new tax regime, the forint's strong year, Lithuania's EU presidency and budget talks, ECB inflation outlook, and a quiet holiday week in European private equity.",
+  "bytes": 6309137,
+  "duration": 788,
+  "pub": "Sat, 02 Jan 2027 04:42:10 +0000"
+ },
+ {
   "date": "2027-01-01",
   "file": "morning-brief-2027-01-01.mp3",
   "title": "Budapest Morning Brief – Friday, 1 January 2027",
@@ -115,14 +124,5 @@
   "bytes": 7662489,
   "duration": 957,
   "pub": "Sun, 20 Dec 2026 04:42:13 +0000"
- },
- {
-  "date": "2026-12-19",
-  "file": "morning-brief-2026-12-19.mp3",
-  "title": "Budapest Morning Brief – Saturday, 19 December 2026",
-  "description": "The Economist names Hungary country of the year as ten billion euros of EU funds arrive on 23 December; MNB sees higher 2027 inflation; France braces for protests; Altor, Inflexion and Abénex lead European mid-market deals.",
-  "bytes": 6523133,
-  "duration": 815,
-  "pub": "Sat, 19 Dec 2026 04:39:39 +0000"
  }
 ]

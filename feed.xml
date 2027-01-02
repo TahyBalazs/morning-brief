@@ -15,6 +15,16 @@
   <itunes:explicit>false</itunes:explicit>
   <itunes:type>episodic</itunes:type>
   <item>
+   <title>Budapest Morning Brief – Saturday, 2 January 2027</title>
+   <description>Hungary's New Year address and new tax regime, the forint's strong year, Lithuania's EU presidency and budget talks, ECB inflation outlook, and a quiet holiday week in European private equity.</description>
+   <enclosure url="https://tahybalazs.github.io/morning-brief/episodes/morning-brief-2027-01-02.mp3" length="6309137" type="audio/mpeg"/>
+   <guid isPermaLink="false">morning-brief-2027-01-02</guid>
+   <pubDate>Sat, 02 Jan 2027 04:42:10 +0000</pubDate>
+   <itunes:duration>00:13:08</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+   <itunes:episodeType>full</itunes:episodeType>
+  </item>
+  <item>
    <title>Budapest Morning Brief – Friday, 1 January 2027</title>
    <description>New Year's Day edition: the Zalaszentbalázs tragedy, Hungary's January wage, pension and family allowance rises, Lithuania's EU Council presidency, the ECB backdrop, and December's European mid-market PE fundraises and exits.</description>
    <enclosure url="https://tahybalazs.github.io/morning-brief/episodes/morning-brief-2027-01-01.mp3" length="6747577" type="audio/mpeg"/>
@@ -141,16 +151,6 @@
    <guid isPermaLink="false">morning-brief-2026-12-20</guid>
    <pubDate>Sun, 20 Dec 2026 04:42:13 +0000</pubDate>
    <itunes:duration>00:15:57</itunes:duration>
-   <itunes:explicit>false</itunes:explicit>
-   <itunes:episodeType>full</itunes:episodeType>
-  </item>
-  <item>
-   <title>Budapest Morning Brief – Saturday, 19 December 2026</title>
-   <description>The Economist names Hungary country of the year as ten billion euros of EU funds arrive on 23 December; MNB sees higher 2027 inflation; France braces for protests; Altor, Inflexion and Abénex lead European mid-market deals.</description>
-   <enclosure url="https://tahybalazs.github.io/morning-brief/episodes/morning-brief-2026-12-19.mp3" length="6523133" type="audio/mpeg"/>
-   <guid isPermaLink="false">morning-brief-2026-12-19</guid>
-   <pubDate>Sat, 19 Dec 2026 04:39:39 +0000</pubDate>
-   <itunes:duration>00:13:35</itunes:duration>
    <itunes:explicit>false</itunes:explicit>
    <itunes:episodeType>full</itunes:episodeType>
   </item>
